@@ -1,0 +1,15 @@
+Execução 00c40a247e6c8d4cf151d14afd38bbe3 | valores sintéticos
+T1 APROVADO | 5/5 registros | médias T=24.00 °C, UR=50.00%, CO2=400.00 ppm
+T2 APROVADO | 5/5 registros | médias T=24.00 °C, UR=50.00%, CO2=2000.00 ppm
+T3 APROVADO | 5/5 registros | médias T=18.00 °C, UR=50.00%, CO2=400.00 ppm
+T4 APROVADO | 5/5 registros | médias T=30.00 °C, UR=50.00%, CO2=400.00 ppm
+T5 APROVADO | 5/5 registros | médias T=24.00 °C, UR=30.00%, CO2=400.00 ppm
+T6 APROVADO | 5/5 registros | médias T=24.00 °C, UR=70.00%, CO2=400.00 ppm
+T7 APROVADO | 5/5 registros | médias T=30.00 °C, UR=70.00%, CO2=2000.00 ppm
+Total de registros: 35/35
+Cenários aprovados: 7/7 | reprovados: 0
+Medições aprovadas: 35 | divergentes: 0 | ausentes: 0
+Tempo médio de preparação dos dados sintéticos: 0.00 ms
+Tempo médio do INSERT no SQLite: 4.41 ms
+Intervalo médio entre chegadas MQTT: 3073.32 ms
+Para RTT fim a fim consulte o Monitor Serial do ESP32.

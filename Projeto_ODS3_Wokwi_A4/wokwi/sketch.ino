@@ -7,6 +7,8 @@
 #include <WiFi.h>
 #include <PubSubClient.h>
 #include <DHTesp.h>
+#include <driver/gpio.h>
+#include <esp_timer.h>
 #if __has_include(<esp_random.h>)
 #include <esp_random.h>
 #else
@@ -69,6 +71,29 @@ struct ExecucaoTeste {
 };
 ExecucaoTeste teste = {};
 
+struct SondaSensor {
+  uint32_t seq;
+  int64_t dhtUs;
+  int64_t adcUs;
+  int64_t envioUs;
+};
+
+struct SondaLed {
+  uint32_t numero;
+  int64_t recebidoUs;
+  int64_t aplicadoUs;
+  int anterior;
+  int nivel;
+};
+
+struct EnsaioDesempenho {
+  char id[13];
+  SondaSensor sensor;
+  SondaLed led;
+  bool sensoresCompletos;
+};
+EnsaioDesempenho desempenho = {};
+
 WiFiClient rede;
 PubSubClient mqtt(rede);
 DHTesp dht;
@@ -90,7 +115,61 @@ void atualizarLed(int co2SimuladoPpm) {
   else if (modoLed == "ON") ledLigado = true;
   else if (modoLed == "OFF") ledLigado = false;
   else ledLigado = (co2SimuladoPpm >= LIMIAR_CO2_EXPERIMENTAL_PPM);
+  SondaLed& sonda = desempenho.led;
+  const gpio_num_t gpio = static_cast<gpio_num_t>(PIN_LED_VERMELHO);
+  bool medir = sonda.recebidoUs > 0 && sonda.aplicadoUs == 0;
+  if (medir) sonda.anterior = gpio_get_level(gpio);
   digitalWrite(PIN_LED_VERMELHO, ledLigado ? HIGH : LOW);
+  if (medir) {
+    sonda.aplicadoUs = esp_timer_get_time();
+    sonda.nivel = gpio_get_level(gpio);
+    Serial.printf("[PERF] LED aplicado | id=%s:%lu | recebido_us=%lld | aplicado_us=%lld | GPIO18=%d->%d\n",
+                  desempenho.id, (unsigned long)sonda.numero, (long long)sonda.recebidoUs,
+                  (long long)sonda.aplicadoUs, sonda.anterior, sonda.nivel);
+  }
+}
+
+void receberEcoDesempenho(const String& mensagem, int64_t retornoUs) {
+  SondaSensor& sonda = desempenho.sensor;
+  if (sonda.seq == 0) return;
+  char esperado[44];
+  snprintf(esperado, sizeof(esperado), "PD:%s:%lu", desempenho.id, (unsigned long)sonda.seq);
+  if (mensagem != esperado) return;
+  char resultado[168];
+  snprintf(resultado, sizeof(resultado), "PS:%s:%lu:%lld:%lld:%lld:%lld", desempenho.id,
+           (unsigned long)sonda.seq, (long long)sonda.dhtUs, (long long)sonda.adcUs,
+           (long long)sonda.envioUs, (long long)retornoUs);
+  sonda.seq = 0;
+  mqtt.publish(TOPICO_ACK, resultado);
+  Serial.printf("[PERF] %s\n", resultado);
+}
+
+void tratarComandoLed(String mensagem, int64_t recebidoUs) {
+  mensagem.trim();
+  mensagem.toUpperCase();
+  int separador = mensagem.indexOf(':');
+  String comando = mensagem.substring(0, separador < 0 ? mensagem.length() : separador);
+  if (comando != "ON" && comando != "OFF" && comando != "AUTO") return;
+  if (separador < 0) {
+    desempenho.led = {};
+  } else {
+    if (desempenho.id[0] == '\0' || modoOperacao != NORMAL) return;
+    String prefixo = comando + ':' + desempenho.id + ':';
+    if (!mensagem.startsWith(prefixo)) return;
+    String sufixo = mensagem.substring(prefixo.length());
+    if (sufixo.length() == 0 || sufixo.length() > 6) return;
+    for (unsigned int i = 0; i < sufixo.length(); i++) {
+      if (sufixo[i] < '0' || sufixo[i] > '9') return;
+    }
+    uint32_t numero = sufixo.toInt();
+    if (numero <= desempenho.led.numero) return;
+    desempenho.led = {numero, recebidoUs, 0, 0, 0};
+    Serial.printf("[PERF] Comando %s recebido | id=%s:%lu | recebido_us=%lld\n", comando.c_str(),
+                  desempenho.id, (unsigned long)numero, (long long)recebidoUs);
+  }
+  modoLed = comando;
+  Serial.printf("Comando MQTT recebido: LED %s%s\n", modoLed.c_str(),
+                modoOperacao == TESTE_AUTOMATICO ? " (aplicado no modo NORMAL)" : "");
 }
 
 void receberAckTeste(const String& mensagem) {
@@ -126,9 +205,19 @@ void receberAckTeste(const String& mensagem) {
 }
 
 void mensagemRecebida(char* topico, byte* dados, unsigned int tamanho) {
+  int64_t recebidoUs = esp_timer_get_time();
   String mensagem;
   for (unsigned int i = 0; i < tamanho; i++) mensagem += (char)dados[i];
   if (String(topico) == TOPICO_ACK) {
+    if (desempenho.id[0] && mensagem == String("PF:") + desempenho.id) {
+      desempenho.sensoresCompletos = true;
+      desempenho.sensor = {};
+      return;
+    }
+    if (mensagem.startsWith("PD:")) {
+      receberEcoDesempenho(mensagem, recebidoUs);
+      return;
+    }
     if (modoOperacao == TESTE_AUTOMATICO) {
       receberAckTeste(mensagem);
       return;
@@ -146,12 +235,7 @@ void mensagemRecebida(char* topico, byte* dados, unsigned int tamanho) {
                     (double)somaRttMs / totalAck, (unsigned long)totalAck);
     }
   } else if (String(topico) == TOPICO_COMANDO) {
-    mensagem.trim(); mensagem.toUpperCase();
-    if (mensagem == "ON" || mensagem == "OFF" || mensagem == "AUTO") {
-      modoLed = mensagem;
-      Serial.printf("Comando MQTT recebido: LED %s%s\n", modoLed.c_str(),
-                    modoOperacao == TESTE_AUTOMATICO ? " (aplicado no modo NORMAL)" : "");
-    }
+    tratarComandoLed(mensagem, recebidoUs);
   }
 }
 
@@ -266,6 +350,8 @@ void tratarComandoSerial(String comando) {
                     teste.id, teste.confirmadas, TOTAL_TESTE);
       return;
     }
+    if (desempenho.led.numero > 0) modoLed = "AUTO";
+    desempenho = {};
     modoOperacao = TESTE_AUTOMATICO;
     ultimaSequenciaAguardandoAck = 0;
     teste = {};
@@ -283,8 +369,20 @@ void tratarComandoSerial(String comando) {
     if (teste.ativa) pararTeste("INTERROMPIDO pelo operador");
     modoOperacao = NORMAL;
     Serial.println("[MODO] NORMAL | leituras do DHT22 virtual e do potenciometro.");
+  } else if (comando == "MEDIR FIM") {
+    if (desempenho.led.numero > 0) modoLed = "AUTO";
+    desempenho = {};
+    Serial.println("[PERF] Instrumentacao encerrada.");
+  } else if (comando.startsWith("MEDIR ") && modoOperacao == NORMAL && comando.length() == 18) {
+    for (unsigned int i = 6; i < comando.length(); i++) {
+      if (!isxdigit((unsigned char)comando[i])) return;
+    }
+    if (desempenho.led.numero > 0) modoLed = "AUTO";
+    desempenho = {};
+    comando.substring(6).toCharArray(desempenho.id, sizeof(desempenho.id));
+    Serial.printf("[PERF] Armado | execucao=%s | DHT22 e potenciometro no modo NORMAL\n", desempenho.id);
   } else if (comando.length() > 0) {
-    Serial.println("[MODO] Comandos do serial: TESTE_AUTOMATICO, PARAR, NORMAL.");
+    Serial.println("[MODO] Comandos do serial: TESTE_AUTOMATICO, PARAR, NORMAL, MEDIR ID, MEDIR FIM.");
   }
 }
 
@@ -308,9 +406,12 @@ void lerComandosSerial() {
 }
 
 void realizarLeituraEPublicar() {
+  bool ensaioAtivo = desempenho.id[0] != '\0';
   unsigned long inicioLeitura = millis();
   TempAndHumidity medicao = dht.getTempAndHumidity();
+  int64_t detectadoDhtUs = ensaioAtivo ? esp_timer_get_time() : 0;
   int adc = analogRead(PIN_POT_CO2_SIMULADO);
+  int64_t detectadoAdcUs = ensaioAtivo ? esp_timer_get_time() : 0;
   int co2SimuladoPpm = 400 + (int)round((adc / 4095.0) * 1600.0);
   unsigned long tempoLeituraMs = millis() - inicioLeitura;
 
@@ -328,26 +429,48 @@ void realizarLeituraEPublicar() {
 
   if (!mqtt.connected()) { Serial.println("[MQTT] Sem conexao, mensagem nao publicada."); return; }
   numeroSequencia++;
-  char payload[360];
+  char campos[190] = "";
+  SondaSensor& sensor = desempenho.sensor;
+  const SondaLed& led = desempenho.led;
+  if (ensaioAtivo && sensor.seq && detectadoAdcUs - sensor.envioUs >= 8000000) {
+    Serial.printf("[PERF] Sem eco | id=%s:%lu\n", desempenho.id, (unsigned long)sensor.seq);
+    sensor.seq = 0;
+  }
+  bool sondar = ensaioAtivo && !desempenho.sensoresCompletos && sensor.seq == 0;
+  if (ensaioAtivo) {
+    int prefixo = snprintf(campos, sizeof(campos), ",\"perf_id\":\"%s\",\"perf_sensor\":%s",
+                          desempenho.id, sondar ? "true" : "false");
+    if (led.aplicadoUs > 0) {
+      snprintf(campos + prefixo, sizeof(campos) - prefixo, ",\"perf_led\":[%lu,%lld,%lld,%d,%d]",
+               (unsigned long)led.numero, (long long)led.recebidoUs, (long long)led.aplicadoUs,
+               led.anterior, led.nivel);
+    }
+  }
+  char payload[480];
   if (!montarPayload(payload, sizeof(payload), numeroSequencia, medicao.temperature,
-                     medicao.humidity, co2SimuladoPpm, tempoLeituraMs, "")) {
+                     medicao.humidity, co2SimuladoPpm, tempoLeituraMs, campos)) {
     Serial.println("[MQTT] JSON excedeu o buffer.");
     return;
   }
   instanteUltimoEnvioMs = millis();
   ultimaSequenciaAguardandoAck = numeroSequencia;
+  if (sondar) sensor = {numeroSequencia, detectadoDhtUs, detectadoAdcUs, esp_timer_get_time()};
   bool sucesso = mqtt.publish(TOPICO_DADOS, payload);
   unsigned long tempoChamadaPublishMs = millis() - instanteUltimoEnvioMs;
   Serial.printf("[MQTT] publish=%s | chamada publish=%lu ms | media leitura=%.1f ms\n",
     sucesso ? "OK" : "FALHOU", tempoChamadaPublishMs,
     (double)somaLeituraMs / totalLeituras);
   if (sucesso) Serial.println(payload);
-  else ultimaSequenciaAguardandoAck = 0;
+  else {
+    ultimaSequenciaAguardandoAck = 0;
+    if (sondar) sensor.seq = 0;
+  }
 }
 
 void setup() {
   Serial.begin(115200);
   pinMode(PIN_LED_VERMELHO, OUTPUT);
+  gpio_input_enable(static_cast<gpio_num_t>(PIN_LED_VERMELHO));
   pinMode(PIN_POT_CO2_SIMULADO, INPUT);
   digitalWrite(PIN_LED_VERMELHO, LOW);
   dht.setup(PIN_DHT, DHTesp::DHT22);

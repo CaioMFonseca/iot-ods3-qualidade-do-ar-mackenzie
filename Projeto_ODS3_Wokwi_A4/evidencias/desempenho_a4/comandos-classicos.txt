@@ -1,0 +1,6 @@
+Comando MQTT literal ON | enviado após seq=71 | rc=0
+Confirmação de ON | seq=72 | LED=ON
+Comando MQTT literal OFF | enviado após seq=72 | rc=0
+Confirmação de OFF | seq=73 | LED=OFF
+Comando MQTT literal AUTO | enviado após seq=73 | rc=0
+Confirmação de AUTO | seq=74 | LED=OFF

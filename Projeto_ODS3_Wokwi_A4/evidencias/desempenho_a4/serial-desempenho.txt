@@ -1,0 +1,291 @@
+[MODO] NORMAL | Comandos do serial: TESTE_AUTOMATICO, PARAR, NORMAL.
+[Wi-Fi] Conectando a Wokwi-GUEST...
+[Wi-Fi] CONECTADO | IP=10.10.0.2 | tempo de conexao=7750 ms
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=1215 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[PERF] Armado | execucao=11CB8F666DDD | DHT22 e potenciometro no modo NORMAL
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=6.0 ms
+{"dispositivo":"esp32-ods3","seq":1,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":6,"uptime_ms":10704,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":true}
+[PERF] PS:11CB8F666DDD:1:10701461:10701782:10705363:11300050
+ACK recebido via EMQX | seq=1 | RTT fim-a-fim=625 ms | media RTT=625.0 ms (1 ACKs)
+[PERF] Comando ON recebido | id=11CB8F666DDD:1 | recebido_us=11479983
+Comando MQTT recebido: LED ON
+[PERF] LED aplicado | id=11CB8F666DDD:1 | recebido_us=11479983 | aplicado_us=13700641 | GPIO18=0->1
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.5 ms
+{"dispositivo":"esp32-ods3","seq":2,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":5,"uptime_ms":13715,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":true,"perf_led":[1,11479983,13700641,0,1]}
+[PERF] PS:11CB8F666DDD:2:13700461:13700534:13716330:14249181
+ACK recebido via EMQX | seq=2 | RTT fim-a-fim=564 ms | media RTT=594.5 ms (2 ACKs)
+[PERF] Comando OFF recebido | id=11CB8F666DDD:2 | recebido_us=14390085
+Comando MQTT recebido: LED OFF
+[PERF] LED aplicado | id=11CB8F666DDD:2 | recebido_us=14390085 | aplicado_us=16710648 | GPIO18=1->0
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.3 ms
+{"dispositivo":"esp32-ods3","seq":3,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":16725,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":true,"perf_led":[2,14390085,16710648,1,0]}
+[PERF] PS:11CB8F666DDD:3:16710461:16710534:16726488:17260181
+ACK recebido via EMQX | seq=3 | RTT fim-a-fim=563 ms | media RTT=584.0 ms (3 ACKs)
+[PERF] Comando ON recebido | id=11CB8F666DDD:3 | recebido_us=17418983
+Comando MQTT recebido: LED ON
+[PERF] LED aplicado | id=11CB8F666DDD:3 | recebido_us=17418983 | aplicado_us=19719641 | GPIO18=0->1
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.2 ms
+{"dispositivo":"esp32-ods3","seq":4,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":5,"uptime_ms":19734,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":true,"perf_led":[3,17418983,19719641,0,1]}
+[PERF] PS:11CB8F666DDD:4:19719461:19719534:19735340:20269462
+ACK recebido via EMQX | seq=4 | RTT fim-a-fim=564 ms | media RTT=579.0 ms (4 ACKs)
+[PERF] Comando OFF recebido | id=11CB8F666DDD:4 | recebido_us=20408983
+Comando MQTT recebido: LED OFF
+[PERF] LED aplicado | id=11CB8F666DDD:4 | recebido_us=20408983 | aplicado_us=22737648 | GPIO18=1->0
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.2 ms
+{"dispositivo":"esp32-ods3","seq":5,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":22752,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":false,"perf_led":[4,20408983,22737648,1,0]}
+[PERF] Comando AUTO recebido | id=11CB8F666DDD:5 | recebido_us=23268461
+Comando MQTT recebido: LED AUTO
+ACK recebido via EMQX | seq=5 | RTT fim-a-fim=543 ms | media RTT=571.8 ms (5 ACKs)
+[PERF] LED aplicado | id=11CB8F666DDD:5 | recebido_us=23268461 | aplicado_us=25743643 | GPIO18=0->0
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.2 ms
+{"dispositivo":"esp32-ods3","seq":6,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":25758,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":false,"perf_led":[5,23268461,25743643,0,0]}
+ACK recebido via EMQX | seq=6 | RTT fim-a-fim=551 ms | media RTT=568.3 ms (6 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":7,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":28760,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":false,"perf_led":[5,23268461,25743643,0,0]}
+ACK recebido via EMQX | seq=7 | RTT fim-a-fim=552 ms | media RTT=566.0 ms (7 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":8,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":31763,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":false,"perf_led":[5,23268461,25743643,0,0]}
+ACK recebido via EMQX | seq=8 | RTT fim-a-fim=532 ms | media RTT=561.8 ms (8 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":9,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":869,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":34766,"modo":"NORMAL","dados_sinteticos":false,"perf_id":"11CB8F666DDD","perf_sensor":false,"perf_led":[5,23268461,25743643,0,0]}
+ACK recebido via EMQX | seq=9 | RTT fim-a-fim=532 ms | media RTT=558.4 ms (9 ACKs)
+[PERF] Instrumentacao encerrada.
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=1001 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":10,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":1001,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":5,"uptime_ms":37768,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=10 | RTT fim-a-fim=553 ms | media RTT=557.9 ms (10 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=1001 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":11,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":1001,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":5,"uptime_ms":40771,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=11 | RTT fim-a-fim=532 ms | media RTT=555.5 ms (11 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":12,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":43773,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=12 | RTT fim-a-fim=532 ms | media RTT=553.6 ms (12 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":13,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":46776,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=13 | RTT fim-a-fim=333 ms | media RTT=536.6 ms (13 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":14,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":49779,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=14 | RTT fim-a-fim=473 ms | media RTT=532.1 ms (14 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":15,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":52782,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=15 | RTT fim-a-fim=533 ms | media RTT=532.1 ms (15 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":16,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":55785,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=16 | RTT fim-a-fim=472 ms | media RTT=528.4 ms (16 ACKs)
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":17,"temperatura_c":24.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":58788,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=17 | RTT fim-a-fim=433 ms | media RTT=522.8 ms (17 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=50.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":18,"temperatura_c":30.0,"umidade_pct":50.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":61791,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=18 | RTT fim-a-fim=511 ms | media RTT=522.1 ms (18 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":19,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":64792,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=19 | RTT fim-a-fim=472 ms | media RTT=519.5 ms (19 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":20,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":67794,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=20 | RTT fim-a-fim=553 ms | media RTT=521.1 ms (20 ACKs)
+[TESTE] INICIADO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | 35 medicoes SINTETICAS | intervalo=3000 ms | aguarda MQTT e ACK do receiver.py
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T1 | medicao=1/5 | posicao=1/35 | seq=21 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T1 1/5 | seq=21 | RTT fim-a-fim=546 ms | media RTT=546.0 ms (1 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T1 | medicao=2/5 | posicao=2/35 | seq=22 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T1 2/5 | seq=22 | RTT fim-a-fim=566 ms | media RTT=556.0 ms (2 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T1 | medicao=3/5 | posicao=3/35 | seq=23 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T1 3/5 | seq=23 | RTT fim-a-fim=526 ms | media RTT=546.0 ms (3 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T1 | medicao=4/5 | posicao=4/35 | seq=24 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T1 4/5 | seq=24 | RTT fim-a-fim=466 ms | media RTT=526.0 ms (4 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T1 | medicao=5/5 | posicao=5/35 | seq=25 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T1 5/5 | seq=25 | RTT fim-a-fim=465 ms | media RTT=513.8 ms (5 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T2 | medicao=1/5 | posicao=6/35 | seq=26 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T2 1/5 | seq=26 | RTT fim-a-fim=486 ms | media RTT=509.2 ms (6 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T2 | medicao=2/5 | posicao=7/35 | seq=27 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T2 2/5 | seq=27 | RTT fim-a-fim=506 ms | media RTT=508.7 ms (7 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T2 | medicao=3/5 | posicao=8/35 | seq=28 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T2 3/5 | seq=28 | RTT fim-a-fim=426 ms | media RTT=498.4 ms (8 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T2 | medicao=4/5 | posicao=9/35 | seq=29 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T2 4/5 | seq=29 | RTT fim-a-fim=545 ms | media RTT=503.6 ms (9 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T2 | medicao=5/5 | posicao=10/35 | seq=30 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T2 5/5 | seq=30 | RTT fim-a-fim=526 ms | media RTT=505.8 ms (10 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T3 | medicao=1/5 | posicao=11/35 | seq=31 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T3 1/5 | seq=31 | RTT fim-a-fim=505 ms | media RTT=505.7 ms (11 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T3 | medicao=2/5 | posicao=12/35 | seq=32 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T3 2/5 | seq=32 | RTT fim-a-fim=546 ms | media RTT=509.1 ms (12 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T3 | medicao=3/5 | posicao=13/35 | seq=33 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T3 3/5 | seq=33 | RTT fim-a-fim=546 ms | media RTT=511.9 ms (13 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T3 | medicao=4/5 | posicao=14/35 | seq=34 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T3 4/5 | seq=34 | RTT fim-a-fim=566 ms | media RTT=515.8 ms (14 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T3 | medicao=5/5 | posicao=15/35 | seq=35 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T3 5/5 | seq=35 | RTT fim-a-fim=525 ms | media RTT=516.4 ms (15 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T4 | medicao=1/5 | posicao=16/35 | seq=36 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T4 1/5 | seq=36 | RTT fim-a-fim=526 ms | media RTT=517.0 ms (16 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T4 | medicao=2/5 | posicao=17/35 | seq=37 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T4 2/5 | seq=37 | RTT fim-a-fim=546 ms | media RTT=518.7 ms (17 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T4 | medicao=3/5 | posicao=18/35 | seq=38 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T4 3/5 | seq=38 | RTT fim-a-fim=526 ms | media RTT=519.1 ms (18 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T4 | medicao=4/5 | posicao=19/35 | seq=39 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T4 4/5 | seq=39 | RTT fim-a-fim=526 ms | media RTT=519.5 ms (19 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T4 | medicao=5/5 | posicao=20/35 | seq=40 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T4 5/5 | seq=40 | RTT fim-a-fim=546 ms | media RTT=520.8 ms (20 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T5 | medicao=1/5 | posicao=21/35 | seq=41 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T5 1/5 | seq=41 | RTT fim-a-fim=525 ms | media RTT=521.0 ms (21 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T5 | medicao=2/5 | posicao=22/35 | seq=42 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T5 2/5 | seq=42 | RTT fim-a-fim=566 ms | media RTT=523.0 ms (22 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T5 | medicao=3/5 | posicao=23/35 | seq=43 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T5 3/5 | seq=43 | RTT fim-a-fim=566 ms | media RTT=524.9 ms (23 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T5 | medicao=4/5 | posicao=24/35 | seq=44 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T5 4/5 | seq=44 | RTT fim-a-fim=546 ms | media RTT=525.8 ms (24 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T5 | medicao=5/5 | posicao=25/35 | seq=45 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T5 5/5 | seq=45 | RTT fim-a-fim=546 ms | media RTT=526.6 ms (25 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T6 | medicao=1/5 | posicao=26/35 | seq=46 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T6 1/5 | seq=46 | RTT fim-a-fim=545 ms | media RTT=527.3 ms (26 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T6 | medicao=2/5 | posicao=27/35 | seq=47 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T6 2/5 | seq=47 | RTT fim-a-fim=506 ms | media RTT=526.5 ms (27 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T6 | medicao=3/5 | posicao=28/35 | seq=48 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T6 3/5 | seq=48 | RTT fim-a-fim=544 ms | media RTT=527.1 ms (28 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T6 | medicao=4/5 | posicao=29/35 | seq=49 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T6 4/5 | seq=49 | RTT fim-a-fim=526 ms | media RTT=527.1 ms (29 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T6 | medicao=5/5 | posicao=30/35 | seq=50 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T6 5/5 | seq=50 | RTT fim-a-fim=525 ms | media RTT=527.0 ms (30 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T7 | medicao=1/5 | posicao=31/35 | seq=51 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T7 1/5 | seq=51 | RTT fim-a-fim=546 ms | media RTT=527.6 ms (31 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T7 | medicao=2/5 | posicao=32/35 | seq=52 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T7 2/5 | seq=52 | RTT fim-a-fim=546 ms | media RTT=528.2 ms (32 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T7 | medicao=3/5 | posicao=33/35 | seq=53 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 3/5 | seq=53 | RTT fim-a-fim=566 ms | media RTT=529.4 ms (33 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T7 | medicao=4/5 | posicao=34/35 | seq=54 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 4/5 | seq=54 | RTT fim-a-fim=526 ms | media RTT=529.3 ms (34 ACKs)
+[TESTE] SINTETICO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | T7 | medicao=5/5 | posicao=35/35 | seq=55 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=4 ms
+[TESTE] ACK recebido | T7 5/5 | seq=55 | RTT fim-a-fim=526 ms | media RTT=529.2 ms (35 ACKs)
+[TESTE] CONCLUIDO | execucao=00c40a247e6c8d4cf151d14afd38bbe3 | 35/35 confirmadas pelo receptor. Envie NORMAL para voltar aos sensores.
+[MODO] NORMAL | leituras do DHT22 virtual e do potenciometro.
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":56,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":6,"uptime_ms":262959,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=56 | RTT fim-a-fim=552 ms | media RTT=522.6 ms (21 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":57,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":265961,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=57 | RTT fim-a-fim=572 ms | media RTT=524.9 ms (22 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":58,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":268963,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=58 | RTT fim-a-fim=532 ms | media RTT=525.2 ms (23 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":59,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":271965,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=59 | RTT fim-a-fim=552 ms | media RTT=526.3 ms (24 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":60,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":274967,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=60 | RTT fim-a-fim=532 ms | media RTT=526.5 ms (25 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":61,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":277968,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=61 | RTT fim-a-fim=552 ms | media RTT=527.5 ms (26 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=4 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":62,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":280970,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=62 | RTT fim-a-fim=513 ms | media RTT=527.0 ms (27 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":63,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":283973,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=63 | RTT fim-a-fim=552 ms | media RTT=527.9 ms (28 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":64,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":286975,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=64 | RTT fim-a-fim=512 ms | media RTT=527.3 ms (29 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":65,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":289977,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=65 | RTT fim-a-fim=552 ms | media RTT=528.1 ms (30 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":66,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":292979,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=66 | RTT fim-a-fim=552 ms | media RTT=528.9 ms (31 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":67,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":295981,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=67 | RTT fim-a-fim=512 ms | media RTT=528.4 ms (32 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":68,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":298983,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=68 | RTT fim-a-fim=511 ms | media RTT=527.8 ms (33 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":69,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":301984,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=69 | RTT fim-a-fim=592 ms | media RTT=529.7 ms (34 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":70,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":304986,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=70 | RTT fim-a-fim=532 ms | media RTT=529.8 ms (35 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":71,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":307988,"modo":"NORMAL","dados_sinteticos":false}
+Comando MQTT recebido: LED ON
+ACK recebido via EMQX | seq=71 | RTT fim-a-fim=558 ms | media RTT=530.6 ms (36 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":72,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":5,"uptime_ms":310996,"modo":"NORMAL","dados_sinteticos":false}
+Comando MQTT recebido: LED OFF
+ACK recebido via EMQX | seq=72 | RTT fim-a-fim=579 ms | media RTT=531.9 ms (37 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":73,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":314005,"modo":"NORMAL","dados_sinteticos":false}
+Comando MQTT recebido: LED AUTO
+ACK recebido via EMQX | seq=73 | RTT fim-a-fim=518 ms | media RTT=531.5 ms (38 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.1 ms
+{"dispositivo":"esp32-ods3","seq":74,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":317013,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=74 | RTT fim-a-fim=472 ms | media RTT=530.0 ms (39 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":75,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":320015,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=75 | RTT fim-a-fim=553 ms | media RTT=530.6 ms (40 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":76,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":323018,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=76 | RTT fim-a-fim=532 ms | media RTT=530.6 ms (41 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":77,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":326020,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=77 | RTT fim-a-fim=552 ms | media RTT=531.1 ms (42 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":78,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":329022,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=78 | RTT fim-a-fim=532 ms | media RTT=531.1 ms (43 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":79,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":332024,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=79 | RTT fim-a-fim=512 ms | media RTT=530.7 ms (44 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":80,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":335026,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=80 | RTT fim-a-fim=512 ms | media RTT=530.3 ms (45 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":81,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":338028,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=81 | RTT fim-a-fim=552 ms | media RTT=530.8 ms (46 ACKs)
+[SENSORES] Temperatura=30.0 C | Umidade=65.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=5.0 ms
+{"dispositivo":"esp32-ods3","seq":82,"temperatura_c":30.0,"umidade_pct":65.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":5,"uptime_ms":341030,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=82 | RTT fim-a-fim=512 ms | media RTT=530.4 ms (47 ACKs)

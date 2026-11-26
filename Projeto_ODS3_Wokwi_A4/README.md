@@ -99,6 +99,15 @@ streamlit run dashboard.py
 
 Acesse a URL local apresentada e clique em **Atualizar dados** para recarregar as medicoes. Selecione `NORMAL` para os sensores ou `TESTE_AUTOMATICO` e o ID da execução para os dados sintéticos recebidos pelo MQTT.
 
+### Ensaio de desempenho da A4
+
+O ensaio de 26/11/2026 confirmou quatro quadros de sensores e quatro transições do LED por MQTT. O relatório documenta os relógios, o significado dos limites de tempo e o procedimento de reprodução.
+
+- [Método, resultados e regressão](docs/RELATORIO_DESEMPENHO_A4.md)
+- [Tabela pronta para a seção 3 do artigo](docs/TABELA_RESULTADOS_A4.md)
+- [CSV com as 16 observações](evidencias/desempenho_a4/medicoes_desempenho.csv)
+- [Gráfico dos sensores](evidencias/desempenho_a4/grafico_sensores.png) e [gráfico do LED](evidencias/desempenho_a4/grafico_led.png)
+
 ## 4. GitHub - lista de publicacao
 
 - [ ] Projeto publico e de autoria do aluno (codigo, diagrama.json, libraries.txt, Python)
