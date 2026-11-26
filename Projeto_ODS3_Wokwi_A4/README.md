@@ -61,6 +61,8 @@ python report_metrics.py
 
 Exibe quantitativo, tempos medios REAIS de leitura, gravacao e intervalo entre mensagens; o **tempo medio de ida-e-volta (RTT)** aparece no Serial Monitor do Wokwi quando o Python responde ACK. Nao invente valores no artigo. Evidencie como os dados foram coletados e o numero de amostras.
 
+O receptor cria o banco SQLite na primeira execução. Os bancos e seus arquivos auxiliares ficam na máquina local. As evidências da entrega estão no [CSV da validação integrada](evidencias/validacao_final/teste_final_validacao.csv), no [CSV de desempenho](evidencias/desempenho_a4/medicoes_desempenho.csv) e nos relatórios correspondentes.
+
 ### Bateria de testes automática
 
 O firmware inicia em `NORMAL`, com leituras do DHT22 virtual e do potenciômetro. Use os comandos no campo de entrada do Monitor Serial do Wokwi e pressione Enter.
