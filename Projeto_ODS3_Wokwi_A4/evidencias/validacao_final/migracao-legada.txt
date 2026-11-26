@@ -1,0 +1,1 @@
+SQLite temporário com esquema legado: migração preservou valores, aplicou os padrões do modo NORMAL e repetiu sem alterações.

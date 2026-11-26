@@ -1,0 +1,197 @@
+[MODO] NORMAL | Comandos do serial: TESTE_AUTOMATICO, PARAR, NORMAL.
+[Wi-Fi] Conectando a Wokwi-GUEST...
+[Wi-Fi] CONECTADO | IP=10.10.0.2 | tempo de conexao=1250 ms
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=110 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[SENSORES] Temperatura=24.0 C | Umidade=50.0 % | CO2 SIMULADO=869 ppm | LED=OFF
+[MQTT] Sem conexao, mensagem nao publicada.
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=77 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[SENSORES] Temperatura=36.0 C | Umidade=60.0 % | CO2 SIMULADO=1001 ppm | LED=ON
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=6.0 ms
+{"dispositivo":"esp32-ods3","seq":1,"temperatura_c":36.0,"umidade_pct":60.0,"co2_simulado_ppm":1001,"co2_eh_simulado":true,"led_ligado":true,"tempo_leitura_ms":6,"uptime_ms":7419,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=1 | RTT fim-a-fim=52 ms | media RTT=52.0 ms (1 ACKs)
+[SENSORES] Temperatura=36.0 C | Umidade=60.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] Sem conexao, mensagem nao publicada.
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=85 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] INICIADO | execucao=00c40a24d41e98be3b034cdbb1faea10 | 35 medicoes SINTETICAS | intervalo=3000 ms | aguarda MQTT e ACK do receiver.py
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=70 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T1 | medicao=1/5 | posicao=1/35 | seq=2 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T1 1/5 | seq=2 | RTT fim-a-fim=108 ms | media RTT=108.0 ms (1 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=77 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T1 | medicao=2/5 | posicao=2/35 | seq=3 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T1 2/5 | seq=3 | RTT fim-a-fim=108 ms | media RTT=108.0 ms (2 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=102 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T1 | medicao=3/5 | posicao=3/35 | seq=4 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T1 3/5 | seq=4 | RTT fim-a-fim=109 ms | media RTT=108.3 ms (3 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=91 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T1 | medicao=4/5 | posicao=4/35 | seq=5 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T1 4/5 | seq=5 | RTT fim-a-fim=108 ms | media RTT=108.2 ms (4 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=96 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T1 | medicao=5/5 | posicao=5/35 | seq=6 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T1 5/5 | seq=6 | RTT fim-a-fim=108 ms | media RTT=108.2 ms (5 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=88 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T2 | medicao=1/5 | posicao=6/35 | seq=7 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T2 1/5 | seq=7 | RTT fim-a-fim=108 ms | media RTT=108.2 ms (6 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=80 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T2 | medicao=2/5 | posicao=7/35 | seq=8 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T2 2/5 | seq=8 | RTT fim-a-fim=308 ms | media RTT=136.7 ms (7 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=81 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T2 | medicao=3/5 | posicao=8/35 | seq=9 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T2 3/5 | seq=9 | RTT fim-a-fim=108 ms | media RTT=133.1 ms (8 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=80 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T2 | medicao=4/5 | posicao=9/35 | seq=10 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T2 4/5 | seq=10 | RTT fim-a-fim=108 ms | media RTT=130.3 ms (9 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=81 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T2 | medicao=5/5 | posicao=10/35 | seq=11 | T=24.0 C | UR=50.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T2 5/5 | seq=11 | RTT fim-a-fim=108 ms | media RTT=128.1 ms (10 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=80 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T3 | medicao=1/5 | posicao=11/35 | seq=12 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T3 1/5 | seq=12 | RTT fim-a-fim=108 ms | media RTT=126.3 ms (11 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=857 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T3 | medicao=2/5 | posicao=12/35 | seq=13 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T3 2/5 | seq=13 | RTT fim-a-fim=948 ms | media RTT=194.8 ms (12 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T3 | medicao=3/5 | posicao=13/35 | seq=14 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T3 3/5 | seq=14 | RTT fim-a-fim=44 ms | media RTT=183.2 ms (13 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=78 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=70 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T3 | medicao=4/5 | posicao=14/35 | seq=15 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T3 4/5 | seq=15 | RTT fim-a-fim=109 ms | media RTT=177.9 ms (14 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=94 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T3 | medicao=5/5 | posicao=15/35 | seq=16 | T=18.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T3 5/5 | seq=16 | RTT fim-a-fim=108 ms | media RTT=173.2 ms (15 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=645 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T4 | medicao=1/5 | posicao=16/35 | seq=17 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T4 1/5 | seq=17 | RTT fim-a-fim=948 ms | media RTT=221.6 ms (16 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=83 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T4 | medicao=2/5 | posicao=17/35 | seq=18 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T4 2/5 | seq=18 | RTT fim-a-fim=108 ms | media RTT=214.9 ms (17 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=97 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T4 | medicao=3/5 | posicao=18/35 | seq=19 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T4 3/5 | seq=19 | RTT fim-a-fim=108 ms | media RTT=209.0 ms (18 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=189 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T4 | medicao=4/5 | posicao=19/35 | seq=20 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T4 4/5 | seq=20 | RTT fim-a-fim=108 ms | media RTT=203.7 ms (19 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=96 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T4 | medicao=5/5 | posicao=20/35 | seq=21 | T=30.0 C | UR=50.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T4 5/5 | seq=21 | RTT fim-a-fim=108 ms | media RTT=198.9 ms (20 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=72 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T5 | medicao=1/5 | posicao=21/35 | seq=22 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T5 1/5 | seq=22 | RTT fim-a-fim=108 ms | media RTT=194.6 ms (21 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=93 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T5 | medicao=2/5 | posicao=22/35 | seq=23 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T5 2/5 | seq=23 | RTT fim-a-fim=108 ms | media RTT=190.6 ms (22 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=80 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T5 | medicao=3/5 | posicao=23/35 | seq=24 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T5 3/5 | seq=24 | RTT fim-a-fim=108 ms | media RTT=187.0 ms (23 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=653 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T5 | medicao=4/5 | posicao=24/35 | seq=25 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T5 4/5 | seq=25 | RTT fim-a-fim=729 ms | media RTT=209.6 ms (24 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T5 | medicao=5/5 | posicao=25/35 | seq=26 | T=24.0 C | UR=30.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T5 5/5 | seq=26 | RTT fim-a-fim=705 ms | media RTT=229.4 ms (25 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T6 | medicao=1/5 | posicao=26/35 | seq=27 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T6 1/5 | seq=27 | RTT fim-a-fim=725 ms | media RTT=248.5 ms (26 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T6 | medicao=2/5 | posicao=27/35 | seq=28 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T6 2/5 | seq=28 | RTT fim-a-fim=685 ms | media RTT=264.7 ms (27 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T6 | medicao=3/5 | posicao=28/35 | seq=29 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T6 3/5 | seq=29 | RTT fim-a-fim=745 ms | media RTT=281.8 ms (28 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T6 | medicao=4/5 | posicao=29/35 | seq=30 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T6 4/5 | seq=30 | RTT fim-a-fim=805 ms | media RTT=299.9 ms (29 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=72 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T6 | medicao=5/5 | posicao=30/35 | seq=31 | T=24.0 C | UR=70.0 % | CO2 SIMULADO=400 ppm | LED esperado=OFF efetivo=OFF | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T6 5/5 | seq=31 | RTT fim-a-fim=65 ms | media RTT=292.0 ms (30 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=93 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T7 | medicao=1/5 | posicao=31/35 | seq=32 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=2 ms
+[TESTE] ACK recebido | T7 1/5 | seq=32 | RTT fim-a-fim=108 ms | media RTT=286.1 ms (31 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=96 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T7 | medicao=2/5 | posicao=32/35 | seq=33 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 2/5 | seq=33 | RTT fim-a-fim=108 ms | media RTT=280.5 ms (32 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=80 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T7 | medicao=3/5 | posicao=33/35 | seq=34 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 3/5 | seq=34 | RTT fim-a-fim=108 ms | media RTT=275.3 ms (33 ACKs)
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=679 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T7 | medicao=4/5 | posicao=34/35 | seq=35 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 4/5 | seq=35 | RTT fim-a-fim=829 ms | media RTT=291.6 ms (34 ACKs)
+[TESTE] SINTETICO | execucao=00c40a24d41e98be3b034cdbb1faea10 | T7 | medicao=5/5 | posicao=35/35 | seq=36 | T=30.0 C | UR=70.0 % | CO2 SIMULADO=2000 ppm | LED esperado=ON efetivo=ON | publish=OK | tentativa=1 | chamada publish=3 ms
+[TESTE] ACK recebido | T7 5/5 | seq=36 | RTT fim-a-fim=45 ms | media RTT=284.5 ms (35 ACKs)
+[TESTE] CONCLUIDO | execucao=00c40a24d41e98be3b034cdbb1faea10 | 35/35 confirmadas pelo receptor. Envie NORMAL para voltar aos sensores.
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=99 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[MODO] NORMAL | leituras do DHT22 virtual e do potenciometro.
+[SENSORES] Temperatura=36.0 C | Umidade=60.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] Sem conexao, mensagem nao publicada.
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=224 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[SENSORES] Temperatura=36.0 C | Umidade=60.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] Sem conexao, mensagem nao publicada.
+[MQTT] Conectando a broker.emqx.io:1883...
+[MQTT] CONECTADO | tempo de conexao=79 ms
+[MQTT] Topico de publicacao: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[SENSORES] Temperatura=36.0 C | Umidade=60.0 % | CO2 SIMULADO=999 ppm | LED=OFF
+[MQTT] publish=OK | chamada publish=3 ms | media leitura=6.0 ms
+{"dispositivo":"esp32-ods3","seq":37,"temperatura_c":36.0,"umidade_pct":60.0,"co2_simulado_ppm":999,"co2_eh_simulado":true,"led_ligado":false,"tempo_leitura_ms":6,"uptime_ms":155791,"modo":"NORMAL","dados_sinteticos":false}
+ACK recebido via EMQX | seq=37 | RTT fim-a-fim=52 ms | media RTT=52.0 ms (2 ACKs)

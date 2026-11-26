@@ -1,0 +1,40 @@
+2026-11-24 15:13:03.231 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-24 15:13:05.097 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-11-24 15:13:05.097 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-11-24 15:13:05.097 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-11-24 15:13:05.098 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-11-24 15:13:10.439 WARNING streamlit.deprecation_util: Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-24 15:13:11.429 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-11-24 15:13:11.430 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-11-24 15:13:11.444 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-11-24 15:13:11.445 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-11-24 15:13:11.445 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-11-24 15:13:11.445 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-11-24 15:13:11.446 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-11-24 15:13:11.875 WARNING streamlit.deprecation_util: Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-24 15:13:11.883 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-11-24 15:13:11.883 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+2026-11-24 15:13:11.890 DEBUG   streamlit.runtime.scriptrunner.script_runner: Beginning script thread
+2026-11-24 15:13:11.891 DEBUG   streamlit.runtime.scriptrunner.script_runner: Running script
+2026-11-24 15:13:11.891 DEBUG   streamlit.runtime.media_file_manager: Disconnecting files for session with ID test session id
+2026-11-24 15:13:11.891 DEBUG   streamlit.runtime.media_file_manager: Sessions still active: dict_keys([])
+2026-11-24 15:13:11.891 DEBUG   streamlit.runtime.media_file_manager: Files: 0; Sessions with files: 0
+2026-11-24 15:13:12.190 WARNING streamlit.deprecation_util: Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-24 15:13:12.198 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned files...
+2026-11-24 15:13:12.198 DEBUG   streamlit.runtime.media_file_manager: Removing orphaned deferred callables...
+Pinos, bibliotecas, Monitor Serial, broker, tópicos e matriz T1–T7 coincidem.
+Dependências instaladas: paho-mqtt==2.2.0, streamlit==1.67.0, pandas==2.3.3
+Dashboard NORMAL: filtros e indicadores carregaram.
+Dashboard TESTE_AUTOMATICO: filtro por execução e indicadores carregaram.

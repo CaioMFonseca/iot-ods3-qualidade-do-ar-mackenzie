@@ -1,0 +1,123 @@
+{
+  "normal": {
+    "leituras_distintas_serial": [
+      [
+        24.0,
+        50.0,
+        869,
+        "OFF"
+      ],
+      [
+        36.0,
+        60.0,
+        999,
+        "OFF"
+      ],
+      [
+        36.0,
+        60.0,
+        1001,
+        "ON"
+      ]
+    ],
+    "registros_novos": 2,
+    "seq_conciliados": [
+      1,
+      37
+    ],
+    "rtt_ms": {
+      "n": 2,
+      "media": 52.0,
+      "min": 52,
+      "max": 52
+    },
+    "leitura_ms": {
+      "n": 2,
+      "media": 6.0,
+      "min": 6.0,
+      "max": 6.0
+    },
+    "insert_ms": {
+      "n": 2,
+      "media": 20.33,
+      "min": 6.405199999790057,
+      "max": 34.25659999993513
+    },
+    "publish_ms": {
+      "n": 2,
+      "media": 3.0,
+      "min": 3,
+      "max": 3
+    }
+  },
+  "conexoes": {
+    "Wi-Fi": {
+      "n": 1,
+      "media": 1250.0,
+      "min": 1250,
+      "max": 1250
+    },
+    "MQTT": {
+      "n": 35,
+      "media": 163.63,
+      "min": 70,
+      "max": 857
+    }
+  },
+  "automatico": {
+    "execucao": "00c40a24d41e98be3b034cdbb1faea10",
+    "n": 35,
+    "seq_inicial": 2,
+    "seq_final": 36,
+    "cenarios": {
+      "T1": 5,
+      "T2": 5,
+      "T3": 5,
+      "T4": 5,
+      "T5": 5,
+      "T6": 5,
+      "T7": 5
+    },
+    "ack_capturados": 35,
+    "publicacoes_capturadas": 35,
+    "ack_serial_conciliados": 35,
+    "concluiu": true,
+    "aprovadas": 35,
+    "rtt_ms": {
+      "n": 35,
+      "media": 284.54,
+      "min": 44,
+      "max": 948
+    },
+    "publish_ms": {
+      "n": 35,
+      "media": 2.74,
+      "min": 2,
+      "max": 3
+    },
+    "preparacao_ms": {
+      "n": 35,
+      "media": 0.03,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "insert_ms": {
+      "n": 35,
+      "media": 22.72,
+      "min": 1.9009000002370158,
+      "max": 615.6777000001057
+    },
+    "intervalo_parede_ms": {
+      "n": 33,
+      "media": 87753.17,
+      "min": 3040.607699999782,
+      "max": 169787.99499999968
+    },
+    "intervalo_simulado_ms": {
+      "n": 34,
+      "media": 3853.32,
+      "min": 3008,
+      "max": 5052
+    }
+  }
+}

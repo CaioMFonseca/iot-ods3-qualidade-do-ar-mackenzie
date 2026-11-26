@@ -1,0 +1,9 @@
+test_ack_qualificado_e_reenvio (__main__.TesteLocal.test_ack_qualificado_e_reenvio) ... ok
+test_banco_indisponivel_nao_confirma (__main__.TesteLocal.test_banco_indisponivel_nao_confirma) ... ok
+test_normal_e_reabertura_preservam_registro (__main__.TesteLocal.test_normal_e_reabertura_preservam_registro) ... ok
+test_relatorio_auto_com_sete_cenarios_e_csv (__main__.TesteLocal.test_relatorio_auto_com_sete_cenarios_e_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.497s
+
+OK

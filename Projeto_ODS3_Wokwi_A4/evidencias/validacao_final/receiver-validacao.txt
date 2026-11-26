@@ -1,0 +1,41 @@
+[MQTT] Conectado a broker.emqx.io:1883 | retorno=Success
+[MQTT] Escutando: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[DADO] NORMAL 2026-11-24T17:18:11.410+00:00 seq=1 T=36.0 °C UR=60.0% CO2_SIM=1001 ppm LED=ON gravacao=6.41 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T1 medicao=1/5 posicao=01/35 2026-11-24T17:21:33.320+00:00 seq=2 T=24.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=3.63 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T1 medicao=2/5 posicao=02/35 2026-11-24T17:23:19.139+00:00 seq=3 T=24.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=3.06 ms | ACK enviado
+[MQTT] Conectado a broker.emqx.io:1883 | retorno=Success
+[MQTT] Escutando: mackenzie/ods3/qualidadear/projeto2026-7f82/medicoes
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T1 medicao=3/5 posicao=03/35 2026-11-24T17:26:07.714+00:00 seq=4 T=24.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=7.65 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T1 medicao=4/5 posicao=04/35 2026-11-24T17:27:59.285+00:00 seq=5 T=24.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=4.38 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T1 medicao=5/5 posicao=05/35 2026-11-24T17:29:45.918+00:00 seq=6 T=24.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=3.49 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T2 medicao=1/5 posicao=06/35 2026-11-24T17:32:35.707+00:00 seq=7 T=24.0 °C UR=50.0% CO2_SIM=2000 ppm LED=ON gravacao=2.51 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T2 medicao=2/5 posicao=07/35 2026-11-24T17:34:36.553+00:00 seq=8 T=24.0 °C UR=50.0% CO2_SIM=2000 ppm LED=ON gravacao=615.68 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T2 medicao=3/5 posicao=08/35 2026-11-24T17:36:38.460+00:00 seq=9 T=24.0 °C UR=50.0% CO2_SIM=2000 ppm LED=ON gravacao=6.08 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T2 medicao=4/5 posicao=09/35 2026-11-24T17:38:28.942+00:00 seq=10 T=24.0 °C UR=50.0% CO2_SIM=2000 ppm LED=ON gravacao=7.17 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T2 medicao=5/5 posicao=10/35 2026-11-24T17:40:29.802+00:00 seq=11 T=24.0 °C UR=50.0% CO2_SIM=2000 ppm LED=ON gravacao=3.07 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T3 medicao=1/5 posicao=11/35 2026-11-24T17:42:49.035+00:00 seq=12 T=18.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=2.88 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T3 medicao=2/5 posicao=12/35 2026-11-24T17:44:04.407+00:00 seq=13 T=18.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=5.29 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T3 medicao=3/5 posicao=13/35 2026-11-24T17:44:10.455+00:00 seq=14 T=18.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=6.29 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T3 medicao=4/5 posicao=14/35 2026-11-24T17:46:44.511+00:00 seq=15 T=18.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=3.21 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T3 medicao=5/5 posicao=15/35 2026-11-24T17:48:40.820+00:00 seq=16 T=18.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=4.60 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T4 medicao=1/5 posicao=16/35 2026-11-24T17:50:32.841+00:00 seq=17 T=30.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=6.12 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T4 medicao=2/5 posicao=17/35 2026-11-24T17:51:18.159+00:00 seq=18 T=30.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=4.71 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T4 medicao=3/5 posicao=18/35 2026-11-24T17:53:15.215+00:00 seq=19 T=30.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=2.81 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T4 medicao=4/5 posicao=19/35 2026-11-24T17:54:57.393+00:00 seq=20 T=30.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=4.89 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T4 medicao=5/5 posicao=20/35 2026-11-24T17:56:41.815+00:00 seq=21 T=30.0 °C UR=50.0% CO2_SIM=400 ppm LED=OFF gravacao=1.90 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T5 medicao=1/5 posicao=21/35 2026-11-24T17:58:38.198+00:00 seq=22 T=24.0 °C UR=30.0% CO2_SIM=400 ppm LED=OFF gravacao=9.05 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T5 medicao=2/5 posicao=22/35 2026-11-24T18:00:40.136+00:00 seq=23 T=24.0 °C UR=30.0% CO2_SIM=400 ppm LED=OFF gravacao=17.71 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T5 medicao=3/5 posicao=23/35 2026-11-24T18:02:41.057+00:00 seq=24 T=24.0 °C UR=30.0% CO2_SIM=400 ppm LED=OFF gravacao=6.19 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T5 medicao=4/5 posicao=24/35 2026-11-24T18:04:16.886+00:00 seq=25 T=24.0 °C UR=30.0% CO2_SIM=400 ppm LED=OFF gravacao=6.48 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T5 medicao=5/5 posicao=25/35 2026-11-24T18:04:20.068+00:00 seq=26 T=24.0 °C UR=30.0% CO2_SIM=400 ppm LED=OFF gravacao=6.94 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T6 medicao=1/5 posicao=26/35 2026-11-24T18:04:23.135+00:00 seq=27 T=24.0 °C UR=70.0% CO2_SIM=400 ppm LED=OFF gravacao=2.37 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T6 medicao=2/5 posicao=27/35 2026-11-24T18:04:26.261+00:00 seq=28 T=24.0 °C UR=70.0% CO2_SIM=400 ppm LED=OFF gravacao=6.37 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T6 medicao=3/5 posicao=28/35 2026-11-24T18:04:29.362+00:00 seq=29 T=24.0 °C UR=70.0% CO2_SIM=400 ppm LED=OFF gravacao=3.53 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T6 medicao=4/5 posicao=29/35 2026-11-24T18:04:32.403+00:00 seq=30 T=24.0 °C UR=70.0% CO2_SIM=400 ppm LED=OFF gravacao=2.88 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T6 medicao=5/5 posicao=30/35 2026-11-24T18:05:14.496+00:00 seq=31 T=24.0 °C UR=70.0% CO2_SIM=400 ppm LED=OFF gravacao=3.58 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T7 medicao=1/5 posicao=31/35 2026-11-24T18:06:46.945+00:00 seq=32 T=30.0 °C UR=70.0% CO2_SIM=2000 ppm LED=ON gravacao=6.44 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T7 medicao=2/5 posicao=32/35 2026-11-24T18:08:27.237+00:00 seq=33 T=30.0 °C UR=70.0% CO2_SIM=2000 ppm LED=ON gravacao=5.17 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T7 medicao=3/5 posicao=33/35 2026-11-24T18:10:28.102+00:00 seq=34 T=30.0 °C UR=70.0% CO2_SIM=2000 ppm LED=ON gravacao=8.14 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T7 medicao=4/5 posicao=34/35 2026-11-24T18:12:10.383+00:00 seq=35 T=30.0 °C UR=70.0% CO2_SIM=2000 ppm LED=ON gravacao=6.54 ms | ACK enviado
+[TESTE] SINTÉTICO execucao=00c40a24d41e98be3b034cdbb1faea10 T7 medicao=5/5 posicao=35/35 2026-11-24T18:12:37.733+00:00 seq=36 T=30.0 °C UR=70.0% CO2_SIM=2000 ppm LED=ON gravacao=4.36 ms | ACK enviado
+[DADO] NORMAL 2026-11-24T18:16:37.991+00:00 seq=37 T=36.0 °C UR=60.0% CO2_SIM=999 ppm LED=OFF gravacao=34.26 ms | ACK enviado
